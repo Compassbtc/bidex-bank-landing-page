@@ -601,9 +601,16 @@ footer .footer-links {
 
 
 <style>
-/* BIDEX card tag / icon badge color */
-.card .icon {
-  background: #052E16 !important;
+/* BIDEX: keep every card tag / badge / icon label dark green */
+.card .icon,
+.card [class*="tag"],
+.card [class*="badge"],
+.card [class*="pill"],
+.card [class*="chip"],
+.card [data-tag],
+.card [data-badge] {
+  background-color: #052E16 !important;
+  border-color: #052E16 !important;
   color: #ffffff !important;
 }
 </style>
