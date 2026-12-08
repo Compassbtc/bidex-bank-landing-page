@@ -413,7 +413,7 @@ footer .footer-address {
 
   <section class="cta" id="contact">
     <h2 style="position: relative; top: -64px;">JOIN&nbsp;THE BIDEX MOVEMENT.</h2>
-    <p style="position: relative; top: -64px;"><br><a class="btn dark" href="https://t.me/bidexmobileapp" rel="nofollow">LIVE CHAT</a>&nbsp;</p><p style="position: relative; top: -64px;">&nbsp; &nbsp;&nbsp;<a href="https://wa.me/6282144261382" class="btn light">CUSTOMER SUPPORT </a>&nbsp; &nbsp;</p>
+    <p style="position: relative; top: -64px;"><br><a class="btn dark" href="#" onclick="openBidexLiveChat(); return false;" aria-label="Open BIDEX live chat">LIVE CHAT</a>&nbsp;</p><p style="position: relative; top: -64px;">&nbsp; &nbsp;&nbsp;<a href="https://wa.me/6282144261382" class="btn light">CUSTOMER SUPPORT </a>&nbsp; &nbsp;</p>
     
   
   
@@ -637,5 +637,38 @@ body {
   top: -40px !important;
 }
 </style>
+
+
+<script>
+/* BIDEX website live chat: use the same Tawk.to widget as the BIDEX app. */
+window.Tawk_API = window.Tawk_API || {};
+window.bidexOpenTawkOnLoad = false;
+window.Tawk_API.onLoad = function () {
+  try { window.Tawk_API.hideWidget(); } catch (e) {}
+  if (window.bidexOpenTawkOnLoad) {
+    window.bidexOpenTawkOnLoad = false;
+    try { window.Tawk_API.showWidget(); window.Tawk_API.maximize(); } catch (e) {}
+  }
+};
+window.openBidexLiveChat = function () {
+  var api = window.Tawk_API;
+  if (api && typeof api.maximize === "function") {
+    try { api.showWidget(); api.maximize(); } catch (e) {}
+  } else {
+    window.bidexOpenTawkOnLoad = true;
+  }
+};
+(function () {
+  if (document.getElementById("bidex-tawk-widget")) return;
+  window.Tawk_LoadStart = new Date();
+  var script = document.createElement("script");
+  script.id = "bidex-tawk-widget";
+  script.async = true;
+  script.src = "https://embed.tawk.to/6b03db477939353cb51537c3/default";
+  script.charset = "UTF-8";
+  script.setAttribute("crossorigin", "*");
+  document.head.appendChild(script);
+})();
+</script>
 
 </body></html>
