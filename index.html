@@ -603,6 +603,17 @@ footer .footer-links a {
 
 
 <style>
+
+
+/* Move the BIDEX token, app release, movement CTA, and footer sections up 8px together. */
+header.hero > .container.feature,
+header.hero > .container.feature + .container,
+section.cta,
+footer {
+  position: relative;
+  top: -8px;
+}
+
 /* Move only the BUY $BIDEX ON JUPITER tag a further 12px to the right. */
 .buy-bidex {
   position: relative !important;
