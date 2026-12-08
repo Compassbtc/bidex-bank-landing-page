@@ -644,7 +644,7 @@ body {
 window.Tawk_API = window.Tawk_API || {};
 window.bidexOpenTawkOnLoad = false;
 window.Tawk_API.onLoad = function () {
-  try { window.Tawk_API.hideWidget(); } catch (e) {}
+  try { window.Tawk_API.showWidget(); } catch (e) {}
   if (window.bidexOpenTawkOnLoad) {
     window.bidexOpenTawkOnLoad = false;
     try { window.Tawk_API.showWidget(); window.Tawk_API.maximize(); } catch (e) {}
