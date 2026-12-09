@@ -603,12 +603,16 @@ footer {
   padding-bottom: 0 !important;
 }
 
-/* Move the BIDEX token section, Global Technology World, and movement CTA down another 16px. */
-header.hero > .container.feature,
+/* Keep the BIDEX token section in place; move Global Technology World and movement CTA upward 16px. */
+header.hero > .container.feature {
+  position: relative;
+  top: 48px;
+}
+
 header.hero > .container.feature + .container,
 section.cta {
   position: relative;
-  top: 48px;
+  top: 32px;
 }
 
 /* Keep the footer in its existing position. */
